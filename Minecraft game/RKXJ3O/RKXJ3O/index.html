@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0 auto;
+            height: 100vh;
+            text-align: center;
+            background-image: url("attachments/supawit-oat-fin1.png");
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+        #game {
+            margin: 0 auto;
+            display: flex;
+            border: 1px solid black;
+            width: 650px;
+            height: 500px;
+        }
+        #scoreboard {
+            display: flex;
+            justify-content: space-between;
+            width: 650px;
+            margin: 0 auto;
+        }
+        canvas{
+            background: rgba(0,0,0,50%);
+        }
+        #start h1 {
+            top: 50%;
+            z-index: 9999;
+            color: #000000;
+        }
+        #start {
+            height: 100%;
+            align-items: center;
+            align-content: center;
+            background: url("attachments/background.png");
+        }
+        #content {
+            display: none;
+        }
+
+
+
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div id="start">
+        <h1>Kattints a startra a játék indításához</h1>
+        <button id="startbutton" type="submit">Start</button>
+
+</div>
+
+<div id="content">
+<div id="scoreboard">
+    <h1>Pontszám: <span id="score">0</span></h1>
+    <h1>Új sor: <span id="countdown">10</span></h1>
+</div>
+<div>
+    <canvas id="game"></canvas>
+</div>
+</div>
+
+<audio autoplay>
+    <source src="attachments/Minecraft.mp3" type="audio/mp3">
+</audio>
+
+</body>
+</html>
